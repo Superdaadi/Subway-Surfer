@@ -1,0 +1,33 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+.venv*/
+venv/
+env/
+ENV/
+
+# PyInstaller / Build artifacts
+build/
+dist/
+*.manifest
+
+# PyInstaller spec files (uncomment if you don't want to track your .spec file)
+# *.spec
+
+# Environment & local settings
+.env
+.env.local
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
