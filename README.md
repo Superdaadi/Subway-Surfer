@@ -46,14 +46,14 @@ ADB (Android Debug Bridge) ist zwingend erforderlich, außer du deaktivierst die
    Das Gerät sollte mit Status `device` aufgelistet werden. Falls `unauthorized` erscheint, die Sicherheitsabfrage am Handy erneut bestätigen.
 5. **ADB-Pfad in der Konfiguration eintragen** (siehe unten, Feld `ADB`).
 
-> **Hinweis:** In vielen Spielen (auch Subway Surfers) blockiert Android aus Sicherheitsgründen synthetische Touch-Events (`input swipe`/`input tap`) während des Spiels, wenn USB-Debugging über Google Play Protect als "unsicher" eingestuft wird, oder das Gerät reagiert nur auf echte Touch-Hardware-Events. Falls Swipes nicht ankommen, `INPUT_MODE: "keyevent"` (D-Pad-Steuerung) probieren — das funktioniert in vielen Spielen zuverlässiger, setzt aber voraus, dass die App Tastatur-/D-Pad-Eingaben unterstützt.
+> **Hinweis:** In vielen Spielen blockiert Android aus Sicherheitsgründen synthetische Touch-Events (`input swipe`/`input tap`) während des Spiels, wenn USB-Debugging über Google Play Protect als "unsicher" eingestuft wird, oder das Gerät reagiert nur auf echte Touch-Hardware-Events. Falls Swipes nicht ankommen, `INPUT_MODE: "keyevent"` (D-Pad-Steuerung) probieren — das funktioniert in vielen Spielen zuverlässiger, setzt aber voraus, dass die App Tastatur-/D-Pad-Eingaben unterstützt.
 
 ## Installation
 
 ### 1. Repository klonen
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/Superdaadi/Subway-Surfer.git
 cd <repo-ordner>
 ```
 
